@@ -1,0 +1,49 @@
+import java.util.*;
+public class List {
+
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+
+        ArrayList<String> Kids =  new ArrayList<>();
+        ArrayList<String> teens = new ArrayList<>();
+        ArrayList<String> fourteens = new ArrayList<>();
+
+        System.out.println("enter number of pepole:");
+        int number = scanner.nextInt();
+        scanner.nextLine();
+
+
+        for (int i = 0; i < number; i++) {
+            System.out.println("please enter name:");
+            String name = scanner.nextLine();
+
+            System.out.println("please enter age:");
+            int age = scanner.nextInt();
+            scanner.nextLine();
+
+
+            if (age < 18) {
+                System.out.println("You are javan");
+            } else if (age > 18 && age < 65) {
+                System.out.println("You are mian sal");
+            } else
+                System.out.println("You are pir");
+        }
+
+
+        System.out.println("Kides");
+        for(String kid : Kids) {
+            System.out.println(kid);
+        }
+
+        System.out.println("teens");
+        for(String teen : teens) {
+            System.out.println(teen);
+        }
+
+        System.out.println("fourteens");
+        for (String fourteen : fourteens) {
+            System.out.println(fourteen);
+        }
+    }
+}
